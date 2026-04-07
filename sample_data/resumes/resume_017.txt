@@ -1,0 +1,29 @@
+Name: Siddharth Malhotra
+Email: siddharth.m@email.com
+Phone: +91-9876500044
+Location: Gurgaon, India
+
+SUMMARY
+QA engineer with 3 years of experience in test automation, manual testing, and quality assurance for web and mobile applications.
+
+SKILLS
+Selenium, Java, TestNG, Cucumber, BDD, API Testing, Postman, JIRA, SQL, Appium, Performance Testing, JMeter, Git, Jenkins, Agile
+
+EXPERIENCE
+QA Engineer | Publicis Sapient | 2021 - Present
+- Developed test automation frameworks using Selenium and Java
+- Implemented BDD testing using Cucumber and Gherkin
+- Performed API testing using Postman and RestAssured
+- Conducted performance testing using JMeter
+
+Junior QA | Mindtree | 2020 - 2021
+- Executed manual test cases for banking applications
+- Reported and tracked defects using JIRA
+- Wrote SQL queries for database validation
+
+EDUCATION
+B.Tech in Computer Science | Amity University | 2020
+CGPA: 7.6/10
+
+CERTIFICATIONS
+- ISTQB Certified Tester Foundation Level

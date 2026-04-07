@@ -1,0 +1,34 @@
+Name: Megha Reddy
+Email: megha.reddy@email.com
+Phone: +91-9123498765
+Location: Bangalore, India
+
+SUMMARY
+Experienced Java developer with 7 years of experience in enterprise application development using Spring Boot, microservices, and cloud technologies.
+
+SKILLS
+Java, Spring Boot, Spring MVC, Hibernate, Microservices, REST APIs, MySQL, PostgreSQL, Redis, RabbitMQ, Docker, AWS, Maven, JUnit
+
+EXPERIENCE
+Lead Java Developer | Infosys | 2020 - Present
+- Led development of banking microservices handling 10M transactions daily
+- Designed RESTful APIs using Spring Boot and Spring Security
+- Implemented caching strategies using Redis reducing latency by 60%
+- Mentored junior developers and conducted code reviews
+
+Senior Java Developer | Mindtree | 2018 - 2020
+- Developed enterprise applications using Spring MVC and Hibernate
+- Built message queuing systems using RabbitMQ
+- Managed MySQL and PostgreSQL databases
+
+Java Developer | Wipro | 2017 - 2018
+- Developed backend modules using Java and Spring Framework
+- Wrote comprehensive unit tests using JUnit and Mockito
+
+EDUCATION
+B.Tech in Computer Science | JNTU Hyderabad | 2017
+CGPA: 8.0/10
+
+CERTIFICATIONS
+- Oracle Certified Professional Java SE 11 Developer
+- Spring Professional Certification

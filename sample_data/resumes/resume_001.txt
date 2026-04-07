@@ -1,0 +1,30 @@
+Name: Arjun Mehta
+Email: arjun.mehta@email.com
+Phone: +91-9876543210
+Location: Mumbai, India
+
+SUMMARY
+Experienced software engineer with 5 years of experience in Python, Java, and machine learning. Passionate about building scalable systems and data-driven solutions.
+
+SKILLS
+Python, Java, Machine Learning, TensorFlow, SQL, PostgreSQL, REST APIs, Docker, Git, Linux, Agile, Scrum
+
+EXPERIENCE
+Senior Software Engineer | TCS | 2021 - Present
+- Developed machine learning models for customer churn prediction using Python and TensorFlow
+- Built RESTful APIs using Flask and Django for microservices architecture
+- Managed PostgreSQL databases with complex query optimization
+- Led a team of 4 developers in agile sprints
+
+Software Engineer | Infosys | 2019 - 2021
+- Developed backend services in Java and Spring Boot
+- Implemented CI/CD pipelines using Jenkins and Docker
+- Wrote unit tests achieving 90% code coverage
+
+EDUCATION
+B.Tech in Computer Science | IIT Bombay | 2019
+CGPA: 8.5/10
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Google Cloud Professional Data Engineer

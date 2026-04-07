@@ -1,0 +1,30 @@
+Name: Amit Desai
+Email: amit.desai@email.com
+Phone: +91-9876543211
+Location: Pune, India
+
+SUMMARY
+Data engineer with 5 years of experience in building data pipelines, ETL processes, and analytics platforms. Strong expertise in Python, SQL, and cloud data services.
+
+SKILLS
+Python, SQL, Apache Spark, Apache Kafka, Airflow, AWS, Redshift, S3, Glue, PostgreSQL, MongoDB, ETL, Data Modeling, dbt, Snowflake
+
+EXPERIENCE
+Senior Data Engineer | PhonePe | 2021 - Present
+- Architected data lake on AWS using S3, Glue, and Redshift
+- Built real-time streaming pipelines using Apache Kafka
+- Developed ETL jobs using Apache Spark processing 2TB daily
+- Implemented data quality checks using Great Expectations
+
+Data Engineer | Razorpay | 2019 - 2021
+- Built batch processing pipelines using Airflow and Python
+- Managed PostgreSQL and MongoDB databases
+- Created data models using dbt for analytics team
+
+EDUCATION
+B.Tech in Computer Science | COEP Pune | 2019
+CGPA: 8.3/10
+
+CERTIFICATIONS
+- AWS Certified Data Analytics Specialty
+- Snowflake SnowPro Core Certification

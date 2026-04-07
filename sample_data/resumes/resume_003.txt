@@ -1,0 +1,30 @@
+Name: Rahul Patel
+Email: rahul.patel@email.com
+Phone: +91-9988776655
+Location: Hyderabad, India
+
+SUMMARY
+Full stack web developer with 4 years of experience building modern web applications using React, Node.js, and cloud technologies.
+
+SKILLS
+JavaScript, React, Node.js, Express, MongoDB, HTML, CSS, TypeScript, AWS, Firebase, Redux, GraphQL, Git, CI/CD
+
+EXPERIENCE
+Full Stack Developer | Deloitte | 2021 - Present
+- Built responsive web applications using React and TypeScript
+- Developed RESTful APIs and GraphQL endpoints using Node.js and Express
+- Deployed applications on AWS using EC2, S3, and Lambda
+- Implemented real-time features using WebSocket and Firebase
+
+Frontend Developer | HCL Technologies | 2020 - 2021
+- Developed UI components using React and Redux
+- Collaborated with UX designers to implement pixel-perfect designs
+- Optimized application performance reducing load time by 40%
+
+EDUCATION
+B.Tech in Information Technology | NIT Warangal | 2020
+CGPA: 8.2/10
+
+PROJECTS
+- E-commerce platform with React and Node.js
+- Real-time chat application using Socket.io

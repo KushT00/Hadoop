@@ -1,0 +1,31 @@
+Name: Pooja Agarwal
+Email: pooja.agarwal@email.com
+Phone: +91-9988776600
+Location: Noida, India
+
+SUMMARY
+Business analyst with 4 years of experience bridging the gap between technology and business. Skilled in requirements gathering, data analysis, and project management.
+
+SKILLS
+Business Analysis, Requirements Gathering, SQL, Excel, Power BI, JIRA, Agile, Scrum, Stakeholder Management, Process Improvement, Documentation, UAT Testing
+
+EXPERIENCE
+Senior Business Analyst | Capgemini | 2022 - Present
+- Gathered and documented business requirements for banking applications
+- Created dashboards and reports using Power BI for executive decision making
+- Facilitated agile ceremonies including sprint planning and retrospectives
+- Conducted UAT testing and managed defect tracking in JIRA
+
+Business Analyst | Tech Mahindra | 2020 - 2022
+- Analyzed business processes and identified improvement opportunities
+- Wrote SQL queries for data extraction and analysis
+- Created functional specification documents and user stories
+- Managed stakeholder communication across multiple teams
+
+EDUCATION
+MBA in Information Technology | Symbiosis Pune | 2020
+B.Com | Delhi University | 2018
+
+CERTIFICATIONS
+- CBAP (Certified Business Analysis Professional)
+- PSM I (Professional Scrum Master)

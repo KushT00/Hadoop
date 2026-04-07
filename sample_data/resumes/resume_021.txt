@@ -1,0 +1,29 @@
+Name: Gaurav Bhatt
+Email: gaurav.bhatt@email.com
+Phone: +91-9876500088
+Location: Dehradun, India
+
+SUMMARY
+Embedded systems engineer with 5 years of experience in firmware development, IoT, and real-time systems programming.
+
+SKILLS
+C, C++, Embedded C, ARM, RTOS, IoT, Arduino, Raspberry Pi, MQTT, I2C, SPI, UART, PCB Design, Python, Linux, Assembly
+
+EXPERIENCE
+Senior Embedded Engineer | Bosch | 2021 - Present
+- Developed firmware for automotive ECU modules using Embedded C and ARM
+- Implemented real-time communication protocols (CAN, LIN)
+- Designed IoT solutions using MQTT and Raspberry Pi
+- Led firmware testing and validation activities
+
+Embedded Developer | Continental | 2019 - 2021
+- Programmed microcontrollers using C and Assembly
+- Developed drivers for I2C, SPI, and UART interfaces
+- Integrated sensors and actuators for automotive applications
+
+EDUCATION
+M.Tech in Embedded Systems | IIT Roorkee | 2019
+B.Tech in Electronics | GBPUAT Pantnagar | 2017
+
+CERTIFICATIONS
+- ARM Certified Developer

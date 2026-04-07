@@ -1,0 +1,31 @@
+Name: Vikram Singh
+Email: vikram.singh@email.com
+Phone: +91-9112233445
+Location: Delhi, India
+
+SUMMARY
+DevOps engineer with 6 years of experience in cloud infrastructure, automation, and CI/CD pipelines. Expert in AWS, Docker, and Kubernetes.
+
+SKILLS
+AWS, Docker, Kubernetes, Terraform, Jenkins, Ansible, Linux, Bash, Python, CI/CD, Monitoring, Prometheus, Grafana, Nginx, Git
+
+EXPERIENCE
+Senior DevOps Engineer | Flipkart | 2020 - Present
+- Managed Kubernetes clusters running 200+ microservices
+- Implemented infrastructure as code using Terraform and Ansible
+- Set up monitoring and alerting using Prometheus and Grafana
+- Reduced deployment time by 70% through automated CI/CD pipelines
+
+DevOps Engineer | Paytm | 2018 - 2020
+- Containerized applications using Docker
+- Managed AWS infrastructure including EC2, RDS, and S3
+- Automated server provisioning using Ansible playbooks
+- Implemented log aggregation using ELK Stack
+
+EDUCATION
+B.Tech in Computer Science | DTU Delhi | 2018
+CGPA: 7.8/10
+
+CERTIFICATIONS
+- AWS Certified DevOps Engineer Professional
+- Certified Kubernetes Administrator (CKA)

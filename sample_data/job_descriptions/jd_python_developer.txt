@@ -1,0 +1,39 @@
+Job Title: Senior Python Developer
+
+Company: TechCorp Solutions
+Location: Bangalore, India (Hybrid)
+Experience Required: 3-5 years
+
+Job Description:
+We are looking for an experienced Python developer to join our backend engineering team. The ideal candidate should have strong experience in Python, Django or Flask, REST APIs, and database management.
+
+Required Skills:
+- Python (3+ years of experience)
+- Django or Flask framework
+- REST API development
+- SQL and PostgreSQL or MySQL
+- Git version control
+- Docker containerization
+- Linux operating system
+- Unit testing and test-driven development
+
+Preferred Skills:
+- Machine Learning basics (Scikit-learn, Pandas)
+- Cloud services (AWS or GCP)
+- Redis and caching strategies
+- Celery for task queues
+- CI/CD pipeline experience
+- Microservices architecture
+
+Responsibilities:
+- Design and develop scalable backend services using Python
+- Build and maintain RESTful APIs
+- Optimize database queries and manage database schemas
+- Write clean, maintainable code with proper test coverage
+- Collaborate with frontend team and participate in code reviews
+- Deploy and monitor applications in production environments
+
+Qualifications:
+- B.Tech/M.Tech in Computer Science or related field
+- Strong problem-solving and communication skills
+- Experience with agile development methodologies

@@ -1,0 +1,30 @@
+Name: Manish Chandra
+Email: manish.chandra@email.com
+Phone: +91-9876500066
+Location: Chandigarh, India
+
+SUMMARY
+iOS developer with 3 years of experience building native iPhone and iPad applications using Swift and SwiftUI.
+
+SKILLS
+Swift, SwiftUI, UIKit, Xcode, Core Data, Combine, REST APIs, Firebase, CocoaPods, SPM, Git, MVVM, Unit Testing, App Store
+
+EXPERIENCE
+iOS Developer | Zomato | 2022 - Present
+- Developed new features for Zomato iOS app using Swift and SwiftUI
+- Implemented MVVM architecture with Combine framework
+- Integrated REST APIs and handled offline data persistence with Core Data
+- Published updates to App Store following Apple guidelines
+
+Junior iOS Developer | Ola | 2021 - 2022
+- Built UI components using UIKit and Auto Layout
+- Implemented push notifications using Firebase
+- Fixed bugs and improved app performance
+
+EDUCATION
+B.Tech in Computer Science | PEC Chandigarh | 2021
+CGPA: 8.0/10
+
+PROJECTS
+- Fitness tracking app with HealthKit integration
+- Recipe app with Core Data and CloudKit sync

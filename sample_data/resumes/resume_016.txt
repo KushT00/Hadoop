@@ -1,0 +1,35 @@
+Name: Aditya Rao
+Email: aditya.rao@email.com
+Phone: +91-9876500033
+Location: Mysore, India
+
+SUMMARY
+Cloud architect with 6 years of experience designing and implementing cloud solutions on AWS and Azure. Expert in serverless architecture and microservices.
+
+SKILLS
+AWS, Azure, Cloud Architecture, Serverless, Lambda, API Gateway, CloudFormation, Terraform, Docker, Kubernetes, Python, Node.js, CI/CD, Cost Optimization
+
+EXPERIENCE
+Cloud Architect | Infosys | 2021 - Present
+- Designed multi-region cloud architecture on AWS for enterprise clients
+- Implemented serverless solutions using Lambda, API Gateway, and DynamoDB
+- Reduced cloud costs by 40% through resource optimization
+- Led cloud migration projects from on-premise to AWS
+
+Senior Cloud Engineer | TCS | 2019 - 2021
+- Deployed containerized applications on Kubernetes in Azure AKS
+- Implemented infrastructure as code using CloudFormation and Terraform
+- Set up CI/CD pipelines for cloud deployments
+
+Cloud Engineer | Wipro | 2018 - 2019
+- Managed AWS resources including EC2, S3, RDS, and VPC
+- Automated cloud operations using Python and Bash scripts
+
+EDUCATION
+B.Tech in Computer Science | NIE Mysore | 2018
+CGPA: 8.4/10
+
+CERTIFICATIONS
+- AWS Solutions Architect Professional
+- Azure Solutions Architect Expert
+- HashiCorp Certified Terraform Associate

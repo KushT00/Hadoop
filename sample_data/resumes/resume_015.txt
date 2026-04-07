@@ -1,0 +1,30 @@
+Name: Neha Tiwari
+Email: neha.tiwari@email.com
+Phone: +91-9123400011
+Location: Lucknow, India
+
+SUMMARY
+Python developer with 2 years of experience in backend development, automation, and scripting. Familiar with machine learning basics and data processing.
+
+SKILLS
+Python, Django, Flask, REST APIs, MySQL, MongoDB, Celery, Redis, Selenium, Web Scraping, Docker, Git, Linux, Pandas, NumPy
+
+EXPERIENCE
+Python Developer | Infosys | 2022 - Present
+- Developed web applications using Django and Flask frameworks
+- Built REST APIs for mobile and web clients
+- Automated test cases using Selenium and Python
+- Implemented background task processing using Celery and Redis
+
+Python Intern | Persistent Systems | 2021 - 2022
+- Developed web scraping tools using BeautifulSoup and Scrapy
+- Created data processing scripts using Pandas
+- Assisted in Django application development
+
+EDUCATION
+B.Tech in Computer Science | AKTU Lucknow | 2021
+CGPA: 7.9/10
+
+CERTIFICATIONS
+- Python for Everybody (Coursera)
+- Django for Beginners (Udemy)

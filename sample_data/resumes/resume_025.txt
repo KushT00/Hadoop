@@ -1,0 +1,30 @@
+Name: Harsh Trivedi
+Email: harsh.trivedi@email.com
+Phone: +91-9876533333
+Location: Surat, India
+
+SUMMARY
+Full stack developer with 2 years of experience in Python, Django, React, and PostgreSQL. Familiar with machine learning and data analysis fundamentals.
+
+SKILLS
+Python, Django, React, JavaScript, PostgreSQL, MongoDB, HTML, CSS, REST APIs, Git, Docker, Machine Learning, Pandas, SQL, Linux, Agile
+
+EXPERIENCE
+Full Stack Developer | Simform Solutions | 2022 - Present
+- Built web applications using Django backend and React frontend
+- Designed PostgreSQL database schemas and wrote complex queries
+- Implemented user authentication and authorization modules
+- Deployed applications using Docker on AWS EC2
+
+Software Intern | TatvaSoft | 2021 - 2022
+- Developed frontend components using React
+- Built REST APIs using Django REST Framework
+- Wrote unit tests for backend services
+
+EDUCATION
+B.Tech in Computer Engineering | SVNIT Surat | 2021
+CGPA: 8.1/10
+
+PROJECTS
+- Job portal with Django and React
+- ML-based spam classifier using Scikit-learn

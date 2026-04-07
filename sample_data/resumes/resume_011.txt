@@ -1,0 +1,30 @@
+Name: Riya Banerjee
+Email: riya.banerjee@email.com
+Phone: +91-9123412345
+Location: Kolkata, India
+
+SUMMARY
+Frontend developer with 2 years of experience specializing in React and modern JavaScript frameworks. Passionate about creating beautiful user interfaces.
+
+SKILLS
+JavaScript, React, TypeScript, HTML, CSS, SASS, Redux, Next.js, Figma, Responsive Design, Material UI, Jest, Webpack, Git
+
+EXPERIENCE
+Frontend Developer | Freshworks | 2022 - Present
+- Developed reusable React components for SaaS product
+- Implemented responsive designs using CSS Grid and Flexbox
+- Wrote unit tests using Jest and React Testing Library
+- Collaborated with designers using Figma for UI/UX implementation
+
+Frontend Intern | Zoho | 2021 - 2022
+- Built interactive dashboards using React and Chart.js
+- Implemented state management using Redux
+- Optimized bundle size using code splitting and lazy loading
+
+EDUCATION
+B.Tech in Computer Science | Jadavpur University | 2021
+CGPA: 8.7/10
+
+PROJECTS
+- Portfolio website with Next.js and animations
+- Task management app with React and Firebase

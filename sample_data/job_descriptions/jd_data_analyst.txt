@@ -1,0 +1,38 @@
+Job Title: Data Analyst
+
+Company: Analytics Pro Inc.
+Location: Mumbai, India (On-site)
+Experience Required: 2-4 years
+
+Job Description:
+We are seeking a skilled Data Analyst to help our business teams make data-driven decisions. The role involves analyzing large datasets, creating visualizations, and presenting actionable insights to stakeholders.
+
+Required Skills:
+- SQL (advanced level)
+- Python or R for data analysis
+- Data visualization tools (Tableau or Power BI)
+- Excel (advanced: pivot tables, macros, VLOOKUP)
+- Statistical analysis and hypothesis testing
+- Data cleaning and preprocessing
+- ETL processes
+
+Preferred Skills:
+- Machine Learning fundamentals
+- Pandas, NumPy, Matplotlib
+- Big data tools (Hadoop, Spark)
+- A/B testing experience
+- Business intelligence tools
+- Cloud data warehouses (Redshift, BigQuery)
+
+Responsibilities:
+- Analyze business data to identify trends and patterns
+- Create interactive dashboards and reports for stakeholders
+- Write complex SQL queries for data extraction
+- Perform statistical analysis to support business decisions
+- Collaborate with engineering and product teams
+- Present findings and recommendations to management
+
+Qualifications:
+- Bachelor's degree in Statistics, Mathematics, Computer Science, or related field
+- Strong analytical and problem-solving skills
+- Excellent communication and presentation skills

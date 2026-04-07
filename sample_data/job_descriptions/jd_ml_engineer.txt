@@ -1,0 +1,38 @@
+Job Title: Machine Learning Engineer
+
+Company: AI Innovations Pvt. Ltd.
+Location: Hyderabad, India (Remote)
+Experience Required: 2-5 years
+
+Job Description:
+We are looking for a Machine Learning Engineer to design, develop, and deploy ML models that solve real-world business problems. The ideal candidate should have hands-on experience with deep learning frameworks and large-scale data processing.
+
+Required Skills:
+- Python programming (proficient)
+- Machine Learning algorithms (classification, regression, clustering)
+- Deep Learning frameworks (TensorFlow or PyTorch)
+- NLP or Computer Vision experience
+- SQL and database management
+- Scikit-learn, Pandas, NumPy
+- Model training, evaluation, and deployment
+
+Preferred Skills:
+- Hadoop and Spark for big data processing
+- Cloud ML services (AWS SageMaker, GCP Vertex AI)
+- MLOps and model monitoring
+- Docker and Kubernetes
+- Research publications in ML/AI
+- Experience with LLMs and transformer architectures
+
+Responsibilities:
+- Design and implement machine learning models for production use
+- Process and analyze large datasets for feature engineering
+- Deploy models using containerization and cloud services
+- Collaborate with data engineering team for data pipeline development
+- Stay updated with latest ML research and best practices
+- Document models, experiments, and results
+
+Qualifications:
+- M.Tech/M.Sc in Computer Science, AI, Data Science, or related field
+- Strong foundation in mathematics, statistics, and linear algebra
+- Published research is a plus

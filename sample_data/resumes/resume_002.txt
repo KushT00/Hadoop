@@ -1,0 +1,30 @@
+Name: Priya Sharma
+Email: priya.sharma@email.com
+Phone: +91-9123456789
+Location: Bangalore, India
+
+SUMMARY
+Data analyst with 3 years of experience in data visualization, statistical analysis, and business intelligence. Proficient in SQL, Python, and Tableau.
+
+SKILLS
+SQL, Python, Tableau, Power BI, Excel, R, Statistical Analysis, Data Visualization, Pandas, NumPy, Data Cleaning, ETL
+
+EXPERIENCE
+Data Analyst | Wipro | 2021 - Present
+- Created interactive dashboards using Tableau and Power BI for executive reporting
+- Performed statistical analysis on customer behavior data using Python and R
+- Wrote complex SQL queries for data extraction from large databases
+- Automated weekly reports using Python scripts reducing manual effort by 60%
+
+Junior Data Analyst | Accenture | 2020 - 2021
+- Assisted in ETL pipeline development
+- Cleaned and preprocessed datasets using Pandas and NumPy
+- Generated monthly business reports using Excel and SQL
+
+EDUCATION
+M.Sc in Statistics | Delhi University | 2020
+B.Sc in Mathematics | Mumbai University | 2018
+
+CERTIFICATIONS
+- Tableau Desktop Specialist
+- Google Data Analytics Professional Certificate

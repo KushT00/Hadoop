@@ -1,0 +1,33 @@
+Name: Sneha Gupta
+Email: sneha.gupta@email.com
+Phone: +91-9876512345
+Location: Pune, India
+
+SUMMARY
+Machine learning engineer with 3 years of experience in deep learning, NLP, and computer vision. Strong foundation in mathematics and statistics.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, NLP, Computer Vision, Scikit-learn, Pandas, NumPy, OpenCV, Keras, SQL, Hadoop, Spark
+
+EXPERIENCE
+ML Engineer | Amazon | 2022 - Present
+- Developed NLP models for sentiment analysis and text classification
+- Built computer vision pipelines using OpenCV and PyTorch
+- Trained and deployed models using AWS SageMaker
+- Processed large datasets using Hadoop and Spark
+
+Data Science Intern | Microsoft | 2021 - 2022
+- Implemented recommendation systems using collaborative filtering
+- Performed feature engineering and data preprocessing
+- Created data visualizations for stakeholder presentations
+
+EDUCATION
+M.Tech in AI and Machine Learning | IIIT Hyderabad | 2021
+B.Tech in Computer Science | VIT Vellore | 2019
+
+PUBLICATIONS
+- Research paper on attention mechanisms in NLP (EMNLP 2022)
+
+CERTIFICATIONS
+- Deep Learning Specialization (Coursera - Andrew Ng)
+- TensorFlow Developer Certificate

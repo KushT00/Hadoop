@@ -1,0 +1,29 @@
+Name: Karan Joshi
+Email: karan.joshi@email.com
+Phone: +91-9988001122
+Location: Ahmedabad, India
+
+SUMMARY
+Fresh graduate with strong fundamentals in computer science and programming. Eager to start career in software development.
+
+SKILLS
+C, C++, Java, Python, HTML, CSS, JavaScript, MySQL, Git, Data Structures, Algorithms
+
+EXPERIENCE
+Software Development Intern | StartupXYZ | 2023 (6 months)
+- Developed a student management system using Java and MySQL
+- Created responsive web pages using HTML, CSS, and JavaScript
+- Participated in code reviews and daily standups
+
+EDUCATION
+B.Tech in Computer Engineering | Gujarat Technological University | 2024
+CGPA: 7.5/10
+
+PROJECTS
+- Library Management System (Java, MySQL)
+- Weather App (HTML, CSS, JavaScript, API integration)
+- Student Grade Calculator (Python)
+
+ACHIEVEMENTS
+- Won 2nd place in college hackathon
+- Completed 100+ problems on LeetCode

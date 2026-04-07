@@ -1,0 +1,30 @@
+Name: Nikhil Saxena
+Email: nikhil.saxena@email.com
+Phone: +91-9876511111
+Location: Bhopal, India
+
+SUMMARY
+Backend developer with 4 years of experience in building robust server-side applications using Node.js and Go. Expertise in microservices and distributed systems.
+
+SKILLS
+Node.js, Go, Python, Express, MongoDB, PostgreSQL, Redis, gRPC, Microservices, Docker, Kubernetes, AWS, RabbitMQ, Git, CI/CD, REST APIs
+
+EXPERIENCE
+Senior Backend Developer | Atlassian | 2022 - Present
+- Developed high-throughput microservices using Go and gRPC
+- Built event-driven architectures using RabbitMQ
+- Deployed services on Kubernetes clusters in AWS
+- Implemented caching layers using Redis
+
+Backend Developer | Freshworks | 2020 - 2022
+- Developed RESTful APIs using Node.js and Express
+- Managed MongoDB and PostgreSQL databases
+- Implemented authentication and authorization systems
+- Set up CI/CD pipelines using Jenkins and Docker
+
+EDUCATION
+B.Tech in Computer Science | MANIT Bhopal | 2020
+CGPA: 8.5/10
+
+CERTIFICATIONS
+- AWS Certified Developer Associate

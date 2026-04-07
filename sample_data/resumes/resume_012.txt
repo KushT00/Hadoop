@@ -1,0 +1,30 @@
+Name: Suresh Kumar
+Email: suresh.kumar@email.com
+Phone: +91-9876500011
+Location: Chennai, India
+
+SUMMARY
+Database administrator with 8 years of experience managing enterprise databases. Expert in Oracle, MySQL, and performance tuning.
+
+SKILLS
+Oracle, MySQL, PostgreSQL, SQL Server, Database Administration, Performance Tuning, Backup Recovery, Replication, SQL, PL/SQL, Shell Scripting, Linux
+
+EXPERIENCE
+Senior DBA | HCL Technologies | 2019 - Present
+- Managed Oracle RAC clusters supporting 500+ concurrent users
+- Performed database performance tuning reducing query time by 70%
+- Implemented disaster recovery solutions with RPO of 15 minutes
+- Automated backup procedures using shell scripts
+
+DBA | IBM | 2016 - 2019
+- Administered MySQL and PostgreSQL databases
+- Set up master-slave replication for high availability
+- Migrated legacy databases to cloud platforms
+
+EDUCATION
+MCA | Madras University | 2016
+BCA | Loyola College Chennai | 2013
+
+CERTIFICATIONS
+- Oracle Certified Professional DBA
+- MySQL Database Administrator

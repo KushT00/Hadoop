@@ -1,0 +1,39 @@
+Job Title: Full Stack Web Developer
+
+Company: WebScale Technologies
+Location: Pune, India (Hybrid)
+Experience Required: 2-4 years
+
+Job Description:
+We are hiring a Full Stack Developer to build and maintain modern web applications. The candidate should be proficient in both frontend and backend technologies with a focus on delivering excellent user experiences.
+
+Required Skills:
+- JavaScript and TypeScript
+- React or Angular for frontend development
+- Node.js and Express for backend development
+- HTML, CSS, and responsive design
+- SQL and NoSQL databases (PostgreSQL, MongoDB)
+- REST API design and development
+- Git version control
+
+Preferred Skills:
+- Next.js or Nuxt.js
+- GraphQL
+- Docker and cloud deployment (AWS)
+- Redis for caching
+- CI/CD pipelines
+- Unit testing (Jest, Mocha)
+- Agile/Scrum methodology
+
+Responsibilities:
+- Develop full stack web applications from concept to deployment
+- Build responsive and accessible frontend interfaces
+- Design and implement backend APIs and database schemas
+- Write clean, tested, and well-documented code
+- Optimize application performance and scalability
+- Collaborate with UI/UX designers and product managers
+
+Qualifications:
+- B.Tech in Computer Science or related field
+- Strong understanding of web technologies and best practices
+- Portfolio of web projects is a plus

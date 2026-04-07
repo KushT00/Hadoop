@@ -1,0 +1,30 @@
+Name: Kavita Sharma
+Email: kavita.sharma@email.com
+Phone: +91-9876500055
+Location: Jaipur, India
+
+SUMMARY
+Data scientist with 4 years of experience applying machine learning and statistical methods to solve business problems. Expert in Python and big data technologies.
+
+SKILLS
+Python, R, Machine Learning, Deep Learning, NLP, SQL, Hadoop, Spark, TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib, Tableau, A/B Testing, Statistics
+
+EXPERIENCE
+Data Scientist | Walmart Labs | 2021 - Present
+- Built demand forecasting models using time series analysis and machine learning
+- Developed NLP pipeline for customer review sentiment analysis
+- Processed large datasets using Hadoop and Spark clusters
+- Conducted A/B tests for pricing optimization strategies
+
+Junior Data Scientist | Mu Sigma | 2020 - 2021
+- Applied machine learning algorithms for customer segmentation
+- Created visualizations and dashboards using Matplotlib and Tableau
+- Performed feature engineering and data preprocessing
+
+EDUCATION
+M.Sc in Data Science | IISc Bangalore | 2020
+B.Sc in Computer Science | Rajasthan University | 2018
+
+CERTIFICATIONS
+- IBM Data Science Professional Certificate
+- Machine Learning by Stanford (Coursera)

@@ -1,0 +1,30 @@
+Name: Shruti Pandey
+Email: shruti.pandey@email.com
+Phone: +91-9876500099
+Location: Varanasi, India
+
+SUMMARY
+Python developer with 3 years of experience specializing in data analysis, machine learning, and backend development. Strong skills in SQL and data visualization.
+
+SKILLS
+Python, SQL, Machine Learning, Pandas, NumPy, Scikit-learn, Flask, Django, PostgreSQL, Matplotlib, Seaborn, Jupyter, Git, Docker, AWS, Data Analysis
+
+EXPERIENCE
+Python Developer | Fractal Analytics | 2022 - Present
+- Built machine learning models for retail demand prediction
+- Developed Flask APIs for model serving and integration
+- Performed data analysis using Pandas and SQL on large datasets
+- Created automated reporting dashboards using Matplotlib and Seaborn
+
+Data Analyst | Genpact | 2021 - 2022
+- Analyzed customer data using Python and SQL
+- Built predictive models using Scikit-learn
+- Generated insights and visualizations for business stakeholders
+
+EDUCATION
+M.Sc in Computer Science | BHU Varanasi | 2021
+B.Sc in Computer Science | BHU Varanasi | 2019
+
+CERTIFICATIONS
+- Python for Data Science (IBM)
+- AWS Cloud Practitioner

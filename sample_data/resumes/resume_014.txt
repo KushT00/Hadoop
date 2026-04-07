@@ -1,0 +1,30 @@
+Name: Rohit Verma
+Email: rohit.verma@email.com
+Phone: +91-9876500022
+Location: Bangalore, India
+
+SUMMARY
+Android developer with 3 years of experience building high-performance mobile applications using Kotlin and Java.
+
+SKILLS
+Android, Kotlin, Java, Jetpack Compose, MVVM, Room Database, Retrofit, Firebase, REST APIs, Git, XML, Material Design, Coroutines
+
+EXPERIENCE
+Android Developer | Swiggy | 2022 - Present
+- Developed features for Swiggy consumer app with 50M+ downloads
+- Implemented Jetpack Compose UI components for modern material design
+- Integrated REST APIs using Retrofit and Coroutines
+- Wrote unit tests and UI tests using JUnit and Espresso
+
+Junior Android Developer | CRED | 2021 - 2022
+- Built custom UI components following Material Design guidelines
+- Implemented local data persistence using Room Database
+- Integrated Firebase for push notifications and analytics
+
+EDUCATION
+B.Tech in Computer Science | PES University Bangalore | 2021
+CGPA: 8.1/10
+
+PROJECTS
+- Expense tracker app with Room DB and MVVM architecture
+- News reader app with Retrofit and LiveData

@@ -1,0 +1,30 @@
+Name: Divya Iyer
+Email: divya.iyer@email.com
+Phone: +91-9876522222
+Location: Trivandrum, India
+
+SUMMARY
+AI researcher with 3 years of experience in natural language processing, transformer models, and generative AI. Published researcher with strong Python skills.
+
+SKILLS
+Python, NLP, Transformers, BERT, GPT, LLM, PyTorch, TensorFlow, Hugging Face, LangChain, Machine Learning, Deep Learning, SQL, Linux, Docker, Research
+
+EXPERIENCE
+AI Engineer | Google | 2022 - Present
+- Fine-tuned large language models for domain-specific applications
+- Developed NLP pipelines using Hugging Face Transformers
+- Built RAG systems using LangChain and vector databases
+- Published internal research papers on prompt engineering techniques
+
+Research Intern | Microsoft Research | 2021 - 2022
+- Conducted research on attention mechanisms in transformer architectures
+- Implemented experimental models using PyTorch
+- Contributed to open-source NLP libraries
+
+EDUCATION
+M.Tech in AI | IIT Bombay | 2021
+B.Tech in Computer Science | NIT Trichy | 2019
+
+PUBLICATIONS
+- Paper on efficient fine-tuning of LLMs (ACL 2023)
+- Paper on multilingual NLP models (NAACL 2022)

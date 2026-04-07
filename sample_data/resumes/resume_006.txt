@@ -1,0 +1,30 @@
+Name: Ananya Krishnan
+Email: ananya.k@email.com
+Phone: +91-9876501234
+Location: Chennai, India
+
+SUMMARY
+Big data engineer with 4 years of experience in Hadoop ecosystem, Spark, and data pipeline development. Skilled in processing petabyte-scale datasets.
+
+SKILLS
+Hadoop, Spark, Hive, Pig, Sqoop, Kafka, Python, Java, Scala, SQL, HDFS, MapReduce, Airflow, AWS EMR, Data Pipeline
+
+EXPERIENCE
+Big Data Engineer | Cognizant | 2021 - Present
+- Designed and implemented data pipelines processing 5TB of data daily using Hadoop and Spark
+- Developed MapReduce jobs in Java and Python for large-scale text processing
+- Built ETL workflows using Apache Airflow and Sqoop
+- Optimized Hive queries improving performance by 50%
+
+Data Engineer | TCS | 2020 - 2021
+- Developed Spark applications in Scala for batch processing
+- Managed Kafka streams for real-time data ingestion
+- Created Hive tables and managed HDFS storage
+
+EDUCATION
+M.Tech in Data Science | IIT Madras | 2020
+B.Tech in Computer Science | Anna University | 2018
+
+CERTIFICATIONS
+- Cloudera Certified Data Engineer
+- Databricks Certified Associate Developer for Apache Spark

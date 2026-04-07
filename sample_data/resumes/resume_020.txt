@@ -1,0 +1,30 @@
+Name: Tanya Mishra
+Email: tanya.mishra@email.com
+Phone: +91-9876500077
+Location: Indore, India
+
+SUMMARY
+Software developer with 2 years of experience in Python and Java. Good understanding of data structures, algorithms, and software design patterns.
+
+SKILLS
+Python, Java, C++, SQL, MySQL, MongoDB, Flask, Spring Boot, REST APIs, Git, Docker, Linux, Data Structures, Algorithms, OOP
+
+EXPERIENCE
+Software Developer | LTIMindtree | 2022 - Present
+- Developed microservices using Spring Boot and Python Flask
+- Designed and implemented RESTful APIs for client applications
+- Managed MySQL and MongoDB databases
+- Participated in agile development cycles
+
+Software Intern | Quantiphi | 2021 - 2022
+- Developed backend modules using Python
+- Wrote unit tests and performed code reviews
+- Assisted in Docker containerization of services
+
+EDUCATION
+B.Tech in Computer Science | IET DAVV Indore | 2021
+CGPA: 8.2/10
+
+ACHIEVEMENTS
+- Smart India Hackathon finalist 2020
+- Published research paper on optimization algorithms
